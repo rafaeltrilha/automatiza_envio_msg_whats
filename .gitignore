@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de debug
+debug_*.json
+debug_*.html
+debug_*.txt
+
+# Diretório de saída
+output_posts/
+
+# Ambiente virtual Python (caso você crie um no futuro)
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# Outros
+*.log
+.DS_Store
